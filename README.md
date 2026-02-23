@@ -8,10 +8,10 @@ Motivation
 
 After learning about graphs, depth-first search, and recursive backtracking in class, I wanted to build something that required applying those concepts in a structured and practical way. Instead of solving isolated textbook problems, I designed a system that:
 
-Models a real scenario using graph abstraction
-Applies traversal algorithms with state constraints
-Enforces object-oriented design principles
-Incorporates exception handling and encapsulation
+Models a real scenario using graph abstraction,
+Applies traversal algorithms with state constraints,
+Enforces object-oriented design principles,
+Incorporates exception handling and encapsulation,
 The project helped strengthen my understanding of how theoretical concepts translate into full implementations.
 
 Architecture
@@ -19,36 +19,40 @@ Architecture
 The system is structured into four main components:
 
 Node
+
 Represents a location in the graph.
 Stores:
-A unique identifier
+A unique identifier,
 A traversal marker used during search
 
 Edge
+
 Represents a connection between two nodes.
 Each edge contains:
-Two endpoints
+Two endpoints,
 A connection type (open connection or constrained obstacle)
 
 UndirectedGraph
+
 Implements the graph data structure using an adjacency representation.
 Responsibilities:
-Managing nodes and edges
-Inserting and validating connections
-Checking adjacency relationships
-Returning incident edges
-Throwing exceptions for invalid operations
+Managing nodes and edges,
+Inserting and validating connections,
+Checking adjacency relationships,
+Returning incident edges,
+Throwing exceptions for invalid operations,
 This class follows strict information-hiding principles and exposes only necessary public methods.
 
 Solver
+
 Responsible for:
-Parsing structured input
-Constructing the graph representation
-Identifying entrance and exit nodes
-Executing a modified depth-first search
-Enforcing resource constraints
-Backtracking correctly when necessary
-Returning an iterator representing the solution path
+Parsing structured input,
+Constructing the graph representation,
+Identifying entrance and exit nodes,
+Executing a modified depth-first search,
+Enforcing resource constraints,
+Backtracking correctly when necessary,
+Returning an iterator representing the solution path,
 
 Algorithm Overview
 
@@ -63,17 +67,17 @@ This required maintaining traversal state, resource tracking, and careful restor
 
 Technologies Used
 
-Java
-Object-oriented programming
-Graph data structures
+Java,
+Object-oriented programming,
+Graph data structures,
 Recursive algorithms
 
 Concepts Practiced
 
-Graph modeling and abstraction
-Adjacency list implementation
-Depth-first search traversal
-Backtracking and state restoration
-Iterator usage
-Custom exception handling
+Graph modeling and abstraction,
+Adjacency list implementation,
+Depth-first search traversal,
+Backtracking and state restoration,
+Iterator usage,
+Custom exception handling,
 Encapsulation and clean class design
